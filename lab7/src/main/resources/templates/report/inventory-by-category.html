@@ -1,0 +1,27 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title></title>
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <h1>Tồn kho theo loại</h1>
+    <table border="1" style="width: 100%">
+      <tr>
+        <th>Loại hàng</th>
+        <th>Tổng giá</th>
+        <th>Số sản phẩm</th>
+      </tr>
+      <th:block th:each="item: ${items}">
+        <tr>
+          <td th:text="${item.group.name}"></td>
+          <td th:text="${item.sum}"></td>
+          <td th:text="${item.count}"></td>
+        </tr>
+      </th:block>
+    </table>
+  </body>
+</html>

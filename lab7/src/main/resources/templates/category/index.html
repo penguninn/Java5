@@ -1,0 +1,16 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Category Management</title>
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <h3>CATEGORY MANAGEMENT</h3>
+    <th:block th:replace="~{category/_form} " />
+    <hr />
+    <th:block th:replace="~{category/_table} " />
+  </body>
+</html>
